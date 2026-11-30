@@ -1,6 +1,6 @@
-# Fieldwork: diagnóstico de conversão em um workspace privado
+# offeral: diagnóstico de conversão em um workspace privado
 
-O Fieldwork transforma observações verificáveis sobre sites de negócios locais em próximas ações, propostas e acompanhamento. A experiência pública apresenta o produto; a aplicação completa exige conta ativa.
+A offeral transforma observações verificáveis sobre sites de negócios locais em próximas ações, propostas e acompanhamento. A experiência pública apresenta o produto; a aplicação completa exige conta ativa.
 
 ## Fluxo de páginas
 
@@ -39,7 +39,7 @@ python3 -m http.server 8877
 
 Se Chromium estiver disponível, execute `npm run test:browser` em outro terminal com o servidor ativo. Verifique 360, 390, 768 e 1280 px, URLs privadas sem sessão e isolamento entre papéis. Auditorias heurísticas não provam aumento de conversão sem dados medidos.
 
-## Fieldwork 2.0: Conversão Reversa (2026-11-22)
+## offeral 2.0: Conversão Reversa (2026-11-22)
 
 A navegação **Começar / Continuar** e **Missões e método** utiliza o novo motor em `fieldwork-v2.js`, com conteúdo em `fieldwork-method.js` e estilos em `fieldwork-v2.css`. O login, as permissões, o CRM, as propostas e a biblioteca continuam usando a estrutura anterior, sem retirar dados existentes.
 

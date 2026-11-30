@@ -36,7 +36,7 @@ function statsHTML(){
   '</div><p class="fw-metrics-note">Entradas confirmadas: '+m.paid+'. Uma proposta ou resposta não é um contrato. O prazo não limita quantas missões você pode fazer hoje.</p>';
 }
 function headerHTML(){
-  return '<header class="fw-hero"><span class="fw-overline">FIELDWORK / OPERAÇÃO 10 CONTRATOS</span>'+
+  return '<header class="fw-hero"><span class="fw-overline">OFFERAL / OPERAÇÃO 10 CONTRATOS</span>'+
     '<h2>Aprenda a vender resultados, não apenas websites.</h2>'+
     '<p>Investigue negócios reais, defina o papel comercial de um site intencional e transforme oportunidades em conversas, propostas e contratos. Faça quantas etapas conseguir, quando conseguir.</p></header>'+statsHTML();
 }

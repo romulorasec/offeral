@@ -1,5 +1,5 @@
 -- Password authentication and an active membership are sufficient to enter
--- the Fieldwork workspace. Admin-only operations still require an active
+-- the offeral workspace. Admin-only operations still require an active
 -- admin membership, and tenant authorization remains workspace-scoped.
 -- Keep the legacy helper name for compatibility with existing RLS policies.
 create or replace function private.admin_mfa() returns boolean

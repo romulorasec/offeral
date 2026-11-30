@@ -1,4 +1,4 @@
--- Fieldwork: tenant isolation, administrative provisioning, audits, CRM and learning.
+-- offeral: tenant isolation, administrative provisioning, audits, CRM and learning.
 -- Apply only after creating the project. Initial administrator is provisioned manually.
 create extension if not exists pgcrypto with schema extensions;
 create schema if not exists private;

@@ -1,4 +1,4 @@
-/* Fieldwork 2.0: missões de execução, não calendário de aulas.
+/* offeral 2.0: missões de execução, não calendário de aulas.
    Todo método inclui motivo, procedimento, exemplo, saída e aprofundamento. */
 const f=(id,label,placeholder,required=true,kind="textarea")=>({id,label,placeholder,required,kind});
 const M=(id,title,why,steps,fields,example,stuck,technical,lesson,tools=[])=>({id,title,why,steps,fields,example,stuck,technical,lesson,tools});

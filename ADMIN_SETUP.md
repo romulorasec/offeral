@@ -1,4 +1,4 @@
-# Fieldwork: ativação inicial e segurança
+# offeral: ativação inicial e segurança
 
 Supabase: projeto `xmvbzntawfmgnsuqhztw`. Site: `https://romulorasec.github.io/fieldwork/`.
 
