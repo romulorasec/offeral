@@ -6,11 +6,11 @@ import {resolve,dirname} from "node:path";
 
 const dir=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const read=path=>readFileSync(resolve(dir,path),"utf8");
-const source=read("fieldwork-method.js");
+const source=read("offeral-method.js");
 const method=new Function(source.replace(/^export /gm,"")+"return {MISSIONS,MISSION_IDS};")();
 const missions=method.MISSIONS;
 
-test("Fieldwork 2.0 mantém 10 missões e nenhum bloqueio por dia",()=>{
+test("offeral 2.0 mantém 10 missões e nenhum bloqueio por dia",()=>{
   assert.equal(missions.length,10);
   assert.equal(new Set(missions.map(m=>m.id)).size,10);
   for(const mission of missions){
@@ -38,21 +38,21 @@ test("as missões começam pelo negócio, não por defeitos de website",()=>{
 
 test("integração na versão publicada preserva login e usa o novo motor",()=>{
   const html=read("cloud.html"),bundle=read("cloud.bundle.js"),source=read("cloud.ts");
-  assert.match(html,/fieldwork-v2\.js/);
-  assert.match(html,/fieldwork-v2\.css/);
+  assert.match(html,/offeral-v2\.js/);
+  assert.match(html,/offeral-v2\.css/);
   assert.match(bundle,/window\.__fwApp=\{client:A,state:v/);
   assert.match(bundle,/window\.__fwV2\?\.render/);
   assert.match(source,/__fwV2/);
-  assert.match(read("fieldwork-v2.js"),/fieldwork_sprints/);
-  assert.match(read("fieldwork-v2.js"),/fieldwork_strategies/);
-  assert.match(read("fieldwork-v2.js"),/Salvar rascunho/);
-  assert.match(read("fieldwork-v2.js"),/Concluí\. Próxima missão/);
-  assert.match(read("fieldwork-v2.js"),/Missão/);
-  assert.match(read("fieldwork-v2.js"),/bluebook\.html#/);
+  assert.match(read("offeral-v2.js"),/fieldwork_sprints/);
+  assert.match(read("offeral-v2.js"),/fieldwork_strategies/);
+  assert.match(read("offeral-v2.js"),/Salvar rascunho/);
+  assert.match(read("offeral-v2.js"),/Concluí\. Próxima missão/);
+  assert.match(read("offeral-v2.js"),/Missão/);
+  assert.match(read("offeral-v2.js"),/bluebook\.html#/);
 });
 
 test("missões não registram automaticamente uma conversa ou venda",()=>{
-  const runtime=read("fieldwork-v2.js");
+  const runtime=read("offeral-v2.js");
   assert.match(runtime,/values\.outcome==="Rascunho"/);
   assert.match(runtime,/discovery/);
   assert.match(runtime,/completed_missions/);

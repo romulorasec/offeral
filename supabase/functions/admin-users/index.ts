@@ -40,7 +40,7 @@ Deno.serve(async req => {
   };
   // A one-time token is verified by the app. No email verification or redirect
   // URL allow-list is needed for initial password setup.
-  const setupLink=(token:string)=>`https://romulorasec.github.io/fieldwork/cloud.html#setup?token_hash=${encodeURIComponent(token)}`;
+  const setupLink=(token:string)=>`https://romulorasec.github.io/offeral/cloud.html#setup?token_hash=${encodeURIComponent(token)}`;
 
   try {
     if (req.method === 'GET') {

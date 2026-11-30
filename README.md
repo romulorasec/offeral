@@ -41,7 +41,7 @@ Se Chromium estiver disponível, execute `npm run test:browser` em outro termina
 
 ## offeral 2.0: Conversão Reversa (2026-11-22)
 
-A navegação **Começar / Continuar** e **Missões e método** utiliza o novo motor em `fieldwork-v2.js`, com conteúdo em `fieldwork-method.js` e estilos em `fieldwork-v2.css`. O login, as permissões, o CRM, as propostas e a biblioteca continuam usando a estrutura anterior, sem retirar dados existentes.
+A navegação **Começar / Continuar** e **Missões e método** utiliza o novo motor em `offeral-v2.js`, com conteúdo em `offeral-method.js` e estilos em `offeral-v2.css`. O login, as permissões, o CRM, as propostas e a biblioteca continuam usando a estrutura anterior, sem retirar dados existentes.
 
 - **30 dias são o prazo total do sprint**, não uma restrição para avançar etapas; é possível executar várias missões no mesmo dia.
 - Cada prospect possui **10 missões independentes**: entender negócio, aquisição, objetivo comercial, referência do site ideal, comparação, oportunidade, abordagem, descoberta, proposta e fechamento.

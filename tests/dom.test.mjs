@@ -10,7 +10,7 @@ const directory=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const read=name=>readFileSync(resolve(directory,name),'utf8');
 
 test('a home contém somente apresentação, convite e login',()=>{
-  const w=new Window({url:'https://romulorasec.github.io/fieldwork/index.html'});
+  const w=new Window({url:'https://romulorasec.github.io/offeral/index.html'});
   w.document.write(read('index.html'));
   assert.match(w.document.querySelector('h1')?.textContent||'',/Encontre a oportunidade/);
   assert.ok(w.document.querySelector('a[href="cloud.html"]'));
@@ -119,7 +119,7 @@ test('as 40 instruções diferentes do plano têm procedimento específico',asyn
 });
 
 test('primeiro login abre dia 1, salva evidência e avança para ação 2',async()=>{
-  const w=new Window({url:'https://romulorasec.github.io/fieldwork/cloud.html'});
+  const w=new Window({url:'https://romulorasec.github.io/offeral/cloud.html'});
   w.document.body.innerHTML='<div id="cloud-root"><button data-view="prospects">CRM</button><div id="cloud-content"></div></div>';
   const previousDocument=globalThis.document;
   globalThis.document=w.document;

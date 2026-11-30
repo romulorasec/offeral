@@ -1,4 +1,4 @@
-import {MISSIONS,MISSION_IDS} from "./fieldwork-method.js";
+import {MISSIONS,MISSION_IDS} from "./offeral-method.js";
 
 /* Interface de execução assistida. O bundle legado permanece responsável pelo
    login e CRM; este módulo assume só as rotas Hoje/Missões autenticadas. */

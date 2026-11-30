@@ -1,6 +1,6 @@
 # offeral: ativação inicial e segurança
 
-Supabase: projeto `xmvbzntawfmgnsuqhztw`. Site: `https://romulorasec.github.io/fieldwork/`.
+Supabase: projeto `xmvbzntawfmgnsuqhztw`. Site: `https://romulorasec.github.io/offeral/`.
 
 ## Estado atual e segurança
 
