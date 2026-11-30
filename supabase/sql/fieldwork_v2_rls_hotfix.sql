@@ -1,4 +1,4 @@
--- Fieldwork 2.0: hotfix for INSERT ... RETURNING on prospects and strict tenant scoping.
+-- offeral 2.0: hotfix for INSERT ... RETURNING on prospects and strict tenant scoping.
 -- Applied to Supabase production as the migration
 -- fix_prospect_returning_and_strategy_workspace_rls on 2026-11-22.
 -- Keep RLS enabled. Do not grant anonymous access.

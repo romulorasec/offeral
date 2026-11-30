@@ -1,4 +1,4 @@
--- Fieldwork 2.0 - sprints (30-day outcome window) and per-prospect strategies.
+-- offeral 2.0 - sprints (30-day outcome window) and per-prospect strategies.
 -- This schema was first applied to the live Supabase project on 2026-11-22.
 -- Retains the legacy plan_days, learning_progress and CRM data unchanged.
 -- Reapplying is idempotent; new public tables have RLS and owner + workspace checks.
